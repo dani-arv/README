@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="https://i.pinimg.com/1200x/db/63/50/db6350132efadde62085f252507bbf53.jpg" alt="Banner" width="100%" />
+  <br>
+  <img src="https://demolab.com;❤️+Open+source;Learning+new+stuff!" alt="Typing SVG" />
+</div>
+
 ![Banner](https://i.pinimg.com/1200x/db/63/50/db6350132efadde62085f252507bbf53.jpg)  
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=F7F7F7&vCenter=true&width=435&lines=Backend+Development;❤️+Open+source;Learning+new+stuff!)
 ## 👤 About me 
