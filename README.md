@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://i.pinimg.com/1200x/db/63/50/db6350132efadde62085f252507bbf53.jpg" alt="Banner" width="100%" />
   <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=8B949E&vCenter=true&width=435&lines=Backend+Development;Open+source;Learning+new+stuff!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=435&lines=Backend+Development;Open+source;Learning+new+stuff!" alt="Typing SVG" />
 </div>
 
 ## 👤 About me 
