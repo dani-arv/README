@@ -8,7 +8,7 @@
 Welcome to my profile! I'm **Daniel**, a Junior Developer on my way to become a **Backend Developer**!
 - 🚀 I'm a FOSS Enthusiast!
 - 📖 Learning **TS** and **DSA**!
-- 🍤 [Zen](https://github.com/zen-browser)
+- 🍤 Studying *Multiplatform Application Development*! 
 
 
 ## 🗃️ Technologies and Languages
